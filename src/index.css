@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* tiny extras so it looks OK even if you tweak classes */
+html, body, #root { height: 100%; }
